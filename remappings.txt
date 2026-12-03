@@ -13,4 +13,4 @@ rain-solmem-0.1.28/=dependencies/rain-solmem-0.1.28/
 rain-string-0.3.11/=dependencies/rain-string-0.3.11/
 rain-time-0.1.1/=dependencies/rain-time-0.1.1/
 rain-tofu-erc20-decimals-0.1.5/=dependencies/rain-tofu-erc20-decimals-0.1.5/
-rainlang-0.2.39/=dependencies/rainlang-0.2.39/
+rainlang-0.2.42/=dependencies/rainlang-0.2.42/
